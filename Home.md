@@ -5,3 +5,6 @@ Welcome to the VERA wiki!
 
 ## Design Doc
 [Vera Design Document](https://docs.google.com/document/d/1Np31XpDx6VYIXumBugTueJyG4ysltFuQK_eqcFW95Hw/edit?usp=sharing)
+
+## Zenhub board
+[Board on Zenhub](https://app.zenhub.com/workspaces/cop-health-monitoring-5dc99f5e0f20bf0001e1ad83/board?repos=221037543)
