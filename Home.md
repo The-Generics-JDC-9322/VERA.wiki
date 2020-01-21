@@ -8,3 +8,6 @@ Welcome to the VERA wiki!
 
 ## Zenhub board
 [Board on Zenhub](https://app.zenhub.com/workspaces/cop-health-monitoring-5dc99f5e0f20bf0001e1ad83/board?repos=221037543)
+
+## Canvas Page
+[page link](https://gatech.instructure.com/groups/64152/pages/team-0451-the-generics)
