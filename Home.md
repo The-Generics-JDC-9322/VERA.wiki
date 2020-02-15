@@ -11,3 +11,6 @@ Welcome to the VERA wiki!
 
 ## Canvas Page
 [page link](https://gatech.instructure.com/groups/64152/pages/team-0451-the-generics)
+
+## Gatech Github
+[the-generics](https://github.gatech.edu/the-generics)
